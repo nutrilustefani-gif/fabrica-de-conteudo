@@ -17,7 +17,7 @@ Crie uma página privada **Fábrica de Conteúdo** (ícone 🏭) com um texto cu
 - **🧠 Minha marca** — o conteúdo de `marca/perfil.md`, `marca/voz.md` e `marca/aprendizados.md`,
   com um aviso no topo: "O Claude lê esta página. Para mudar, peça /configurar-fabrica no app."
 - **📘 Método de conteúdo** — o conteúdo de `~/.claude/skills/criar-conteudo/referencias/metodologia.md`,
-  `metodo-bma.md` e `formatos.md` (pode ser em 3 seções da mesma página).
+  `metodo-luana.md` e `formatos.md` (pode ser em 3 seções da mesma página).
 
 Estas cópias existem para o caso de ela usar uma tarefa na nuvem no futuro; as tarefas locais leem
 os arquivos do computador. Sempre que `marca/` mudar, atualize a página **Minha marca**.

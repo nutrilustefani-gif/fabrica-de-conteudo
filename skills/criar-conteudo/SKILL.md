@@ -1,6 +1,6 @@
 ---
 name: criar-conteudo
-description: Escreve conteúdo para Instagram na voz da aluna (roteiro de reels, carrossel slide a slide, sequência de stories, legenda, ganchos e headlines) com a metodologia de conteúdo da Luana Stéfani - humanização, narrativa com progressão, nunca inventar, Método BMA. Lê a marca dela em ~/fabrica-de-conteudo/marca. Use quando ela digitar /criar-conteudo ou pedir "cria um conteúdo sobre", "faz um reels de", "carrossel sobre", "me dá ganchos", "melhora essa legenda", "conteúdo do dia", mesmo sem citar o método. Também é a base de texto das habilidades ideias-das-sessoes e gerar-carrosseis.
+description: Escreve conteúdo para Instagram na voz da aluna (roteiro de reels, carrossel slide a slide, sequência de stories, legenda, ganchos e headlines) com a metodologia de conteúdo da Luana Stéfani - humanização, narrativa com progressão, nunca inventar, Método Luana. Lê a marca dela em ~/fabrica-de-conteudo/marca. Use quando ela digitar /criar-conteudo ou pedir "cria um conteúdo sobre", "faz um reels de", "carrossel sobre", "me dá ganchos", "melhora essa legenda", "conteúdo do dia", mesmo sem citar o método. Também é a base de texto das habilidades ideias-das-sessoes e gerar-carrosseis.
 ---
 
 # Criar conteúdo
@@ -19,7 +19,7 @@ A metodologia é da Luana Stéfani. **A voz, a história e o público são da al
    resultado melhora muito depois do `/configurar-fabrica`.
 2. Leia `referencias/metodologia.md` antes do primeiro conteúdo da conversa. Nela, "mentorada"
    é a aluna que está usando esta habilidade.
-3. Para abertura, corpo, ganchos e chamada: `referencias/metodo-bma.md`.
+3. Para abertura, corpo, ganchos e chamada: `referencias/metodo-luana.md`.
 4. Para o formato de entrega: `referencias/formatos.md`.
 
 ## Como trabalhar
@@ -28,7 +28,7 @@ A metodologia é da Luana Stéfani. **A voz, a história e o público são da al
    conteúdo, qual o próximo passo. Uma ideia central e uma função dominante.
 2. **Pergunte só o essencial** (no máximo 3 perguntas) e só se faltar algo que só ela sabe: um caso
    real, um resultado, o nome do programa. Nunca invente para preencher o buraco.
-3. **Abertura e corpo pelo Método BMA**: jacaré na sala (algo específico que a pessoa vive e
+3. **Abertura e corpo pelo Método Luana**: jacaré na sala (algo específico que a pessoa vive e
    raramente vê nomeado) e vaca roxa (ângulo que foge do óbvio do nicho).
 4. **Escreva com humanização**, na voz dela: tu ou você conforme `voz.md`, as expressões dela, o
    tamanho de frase dela.

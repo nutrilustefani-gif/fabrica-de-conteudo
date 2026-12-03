@@ -1,32 +1,34 @@
-# Método BMA — abertura, retenção, ganchos e CTA
+# Método Luana — abertura, retenção, ganchos e chamada
 
-O Método BMA dá a estrutura; a metodologia (`metodologia.md`) dá o jeito de escrever. Os dois andam juntos: um gancho forte que soa artificial não serve, e uma narrativa humana sem abertura não é vista.
+Método de conteúdo criado por Luana Stéfani (@lustefaninutri). Use para o seu conteúdo; não revenda.
 
-Cada exemplo abaixo aparece em duas versões:
-- **Luana**: para o conteúdo da Luana, falando com nutricionistas, personais e profissionais de saúde.
-- **Mentorada**: para o conteúdo de uma mentorada, falando com as pacientes ou alunas dela (adapte à profissão: nutrição, treino, terapia...).
+O Método Luana dá a estrutura; a metodologia (`metodologia.md`) dá o jeito de escrever. Os dois andam juntos: um gancho forte que soa artificial não serve, e uma narrativa humana sem abertura não é vista.
+
+Cada exemplo abaixo aparece em duas versões, para você adaptar ao seu público:
+- **Para profissionais**: quando o público são nutricionistas, personais e outras profissionais de saúde.
+- **Para pacientes**: quando o público são as pacientes, alunas ou clientes (adapte à profissão: nutrição, treino, terapia...).
 
 ## Dois princípios
 
 **Jacaré na sala** — a abertura traz algo específico e inesperado que a pessoa vive, mas raramente vê nomeado daquele jeito. Não é sensacionalismo: é precisão. Uma dor genérica ("você quer emagrecer?") passa despercebida; uma situação exata ("você come bem o dia todo e às 21h abre a geladeira em pé") faz parar.
 
 **Vaca roxa** — fuja do ângulo que todo mundo do nicho já usou. Pergunte: "o que quase ninguém fala sobre esse tema que essa profissional pode falar?".
-- Luana: o tema é cobrar mais caro. O ângulo não é "você merece cobrar mais", é "você está comunicando preço baixo sem perceber".
-- Mentorada: o tema é beber água. O ângulo não é "beba mais água", é "a sede que você confunde com fome no fim da tarde".
+- Para profissionais: o tema é cobrar mais caro. O ângulo não é "você merece cobrar mais", é "você está comunicando preço baixo sem perceber".
+- Para pacientes: o tema é beber água. O ângulo não é "beba mais água", é "a sede que você confunde com fome no fim da tarde".
 
 ## Quatro jeitos de abrir (os 3 primeiros segundos)
 
 1. **Rótulo** — chama a pessoa pelo perfil ou pelo momento que ela vive.
-   - Luana: "Nutricionista, você tem agenda cheia, mas o dinheiro não fecha no fim do mês?"
-   - Mentorada: "Se você é aquela mulher que começa a dieta toda segunda..."
+   - Para profissionais: "Nutricionista, você tem agenda cheia, mas o dinheiro não fecha no fim do mês?"
+   - Para pacientes: "Se você é aquela mulher que começa a dieta toda segunda..."
 2. **Pergunta de sim** — ela responde "sim" por dentro antes de pensar.
-   - Luana: "Personal, você ainda depende de indicação para conseguir aluno novo todo mês?"
-   - Mentorada: "Você come bem o dia todo e chega à noite morrendo de fome?"
+   - Para profissionais: "Personal, você ainda depende de indicação para conseguir aluno novo todo mês?"
+   - Para pacientes: "Você come bem o dia todo e chega à noite morrendo de fome?"
 3. **Se-então** — filtra quem precisa ouvir (bom para anúncio).
-   - Luana: "Se você é nutricionista e quer sair da consulta avulsa, presta atenção nisso."
-   - Mentorada: "Se você treina há meses e a balança não muda, presta atenção nisso."
+   - Para profissionais: "Se você é nutricionista e quer sair da consulta avulsa, presta atenção nisso."
+   - Para pacientes: "Se você treina há meses e a balança não muda, presta atenção nisso."
 4. **Caso** — começa pelo resultado de alguém. **Só com caso real e autorizado.** Sem caso real, escolha outro jeito de abrir.
-   - Luana: "Como uma nutricionista de cidade pequena encheu a agenda sem postar todo dia." (só se aconteceu de verdade)
+   - Para profissionais: "Como uma nutricionista de cidade pequena encheu a agenda sem postar todo dia." (só se aconteceu de verdade)
 
 ## Três jeitos de segurar a atenção no corpo
 
@@ -38,7 +40,7 @@ Quem assiste precisa sair com algo aplicável, não com uma frase motivacional.
 
 ## Doze modelos de headline e gancho
 
-| # | Modelo | Luana (profissionais de saúde) | Mentorada (pacientes) |
+| # | Modelo | Para profissionais de saúde | Para pacientes |
 |---|---|---|---|
 | 1 | Como fazer | Como nutricionistas fidelizam pacientes sem depender de desconto. | Como parar de beliscar à noite sem cortar o jantar. |
 | 2 | Provocação | Seus pacientes somem depois da segunda consulta? | Você come bem o dia todo e perde o controle à noite? |
@@ -57,6 +59,6 @@ Quando pedirem headlines ou ganchos: entregue 10, usando pelo menos 8 modelos di
 
 ## Chamada para ação
 
-Convide para o próximo passo real que a profissional oferece: sessão de diagnóstico (no caso da Luana), consulta, avaliação, acompanhamento, direct, link na bio, WhatsApp. A chamada precisa continuar a conversa que o conteúdo abriu.
+Convide para o próximo passo real que a profissional oferece: sessão de diagnóstico, consulta, avaliação, acompanhamento, direct, link na bio, WhatsApp. A chamada precisa continuar a conversa que o conteúdo abriu.
 
 Escassez só quando for verdade e informada (número real de vagas, prazo real). "Só 5 vagas por semana" só vale se forem mesmo 5 vagas por semana.

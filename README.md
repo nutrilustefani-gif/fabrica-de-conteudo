@@ -1,6 +1,6 @@
 # Fábrica de Conteúdo
 
-Kit da Luana Stéfani para transformar as suas sessões gravadas no Google Meet em ideias de
+Kit da Luana Stéfani, com o **Método Luana** de conteúdo, para transformar as suas sessões gravadas no Google Meet em ideias de
 conteúdo no Notion, e as ideias escolhidas em carrossel pronto, com a sua voz e a sua marca.
 
 Funciona no **app do Claude** (aba **Code**), no Mac e no Windows. Não precisa de terminal.
@@ -24,6 +24,11 @@ Carrossel pronto (imagens) dentro do card, em 🎨 Arte pronta
 - **Google Meet com as anotações do Gemini** ligadas (planos pagos do Google Workspace ou
   Google AI Pro). Sem isso, dá para soltar transcrições numa pasta do Drive.
 - **Google Chrome** instalado (é com ele que o Claude tira a "foto" de cada slide)
+
+## Passo a passo completo
+
+Leia o **[Guia da aluna](GUIA-DA-ALUNA.md)**: o que separar antes, como buscar referências, todas
+as perguntas que o Claude vai fazer e como fica o dia a dia.
 
 ## Instalar
 
@@ -53,5 +58,9 @@ https://raw.githubusercontent.com/nutrilustefani-gif/fabrica-de-conteudo/main/IN
 Nada seu fica neste repositório. A sua marca, as suas fotos e os seus carrosséis ficam no seu
 computador (pasta `fabrica-de-conteudo`) e no seu Notion.
 
-O método de conteúdo (humanização, Método BMA, ganchos) é da Luana Stéfani e está em
+Os textos seguem o **Método Luana**, o método de conteúdo da Luana Stéfani (@lustefaninutri):
+humanização, narrativa com progressão, nunca inventar, ganchos e chamada. Ele está em
 `skills/criar-conteudo/referencias/`. Use para o seu conteúdo; não revenda.
+
+O visual é **seu**: os modelos do kit vêm com cores neutras e o Claude troca pelas suas cores,
+fontes e referências na configuração. Nada da marca da Luana vai para os seus carrosséis.

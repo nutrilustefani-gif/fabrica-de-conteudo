@@ -17,8 +17,8 @@ que vai processar e vá contando o progresso.
 Leia, na pasta `~/fabrica-de-conteudo/`:
 - `notion.md` (endereços dos bancos). Se não existir, pare e diga para rodar `/configurar-fabrica`.
 - `marca/perfil.md`, `marca/voz.md`, `marca/aprendizados.md`.
-- A metodologia: `~/.claude/skills/criar-conteudo/referencias/metodologia.md`, `metodo-bma.md`
-  e `formatos.md`. **Siga essa metodologia em tudo** (humanização, nunca inventar, Método BMA).
+- A metodologia: `~/.claude/skills/criar-conteudo/referencias/metodologia.md`, `metodo-luana.md`
+  e `formatos.md`. **Siga essa metodologia em tudo** (humanização, nunca inventar, Método Luana).
 
 Ao listar bancos do Notion, prefira `notion-query-data-sources` em modo **view** (o modo sql tem
 cota pequena no plano gratuito), paginando até o fim. Faça cada listagem uma vez e guarde.
@@ -74,7 +74,7 @@ cota pequena no plano gratuito), paginando até o fim. Faça cada listagem uma v
        quebrar crença, contar história, responder objeção, convidar), para quem é, dor e desejo
      - `## O que eu falei na sessão`: tópicos na primeira pessoa com o que ela realmente disse
        (paráfrase fiel; aspas só se a frase estiver literalmente no documento)
-     - `## Ganchos`: 10 ganchos, pelo menos 8 dos 12 modelos do Método BMA, até 15 palavras,
+     - `## Ganchos`: 10 ganchos, pelo menos 8 dos 12 modelos do Método Luana, até 15 palavras,
        com o modelo entre parênteses; ⭐ nos 3 mais fortes
      - `## Conteúdo pronto`: no formato do card, seguindo `formatos.md` (carrossel slide a slide
        no padrão `SLIDE 1 (capa)`, `SLIDE 2`... + LEGENDA; reels com abertura, corpo, chamada e

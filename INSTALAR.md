@@ -89,10 +89,17 @@ Se faltar algum, explique como ligar:
 
 ## 6. Terminar
 
-Diga para ela, nesta ordem:
-1. "Pronto, o kit está instalado." (e o caminho da pasta)
-2. O que ainda falta (Chrome, conector), se faltar.
-3. O próximo passo: **abrir uma sessão nova no app escolhendo a pasta `fabrica-de-conteudo`** e
-   digitar **/configurar-fabrica**. Antes disso, se quiser, ela pode arrastar para
-   `marca/materiais` o mapa da marca, o posicionamento e textos que já escreveu, para
-   `marca/referencias` prints de carrosséis que ela ama e para `marca/fotos` fotos dela.
+Diga para ela, nesta ordem e com estas palavras (adaptando o caminho):
+
+1. "Pronto, o kit está instalado. A sua pasta é: <caminho completo>."
+2. O que ainda falta (Chrome, conector), se faltar, e como resolver.
+3. "Antes de configurar, separe (quanto mais você trouxer, mais o Claude escreve como você):
+   - na pasta **marca/materiais**: mapa da marca, posicionamento, apresentação dos serviços e
+     3 a 5 textos que você escreveu (legendas, roteiros). Se não tiver, tudo bem;
+   - na pasta **marca/referencias**: prints de 3 a 10 carrosséis que você ama (capa e 1 ou 2
+     slides de dentro). Se não tiver, eu crio referências pra você escolher;
+   - na pasta **marca/fotos**: fotos suas para os carrosséis (opcional)."
+4. "Depois, abra uma **sessão nova** no app, escolha a pasta **fabrica-de-conteudo** e digite
+   **/configurar-fabrica**. Eu vou te fazer perguntas sobre você, o seu público, a sua oferta, o
+   seu jeito de falar e o seu visual, no máximo 3 de cada vez. Leva uns 40 minutos e dá para parar
+   e continuar outro dia."
