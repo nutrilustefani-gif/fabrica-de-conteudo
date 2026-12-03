@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Modelo: caderno</title>
+<!-- MODELO "CADERNO": parece uma anotação no bloco de notas do celular ou numa folha de caderno.
+     Bom para lista, checklist, passo a passo, "anota aí", rotina, desabafo curto, bastidor.
+     Troque as variáveis do :root pelas da marca. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --folha:#FFFDF6;          /* cor da folha */
+  --barra:#F6D776;          /* faixa de cima / marca-texto */
+  --texto:#262420;
+  --suave:#8C877C;
+  --destaque:#D9822B;       /* botões da barra, checks, sublinhado */
+  --fonte-titulo:'Inter',sans-serif;
+  --fonte-texto:'Inter',sans-serif;
+  --fonte-mao:'Caveat',cursive;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html:not(.render) body{background:#cfcac4;padding:30px;display:flex;flex-wrap:wrap;gap:30px}
+html:not(.render) .slide{zoom:.42}
+html.render,html.render body{width:1080px;height:1350px;overflow:hidden}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;display:flex;flex-direction:column;
+  background:var(--folha);color:var(--texto);font-family:var(--fonte-texto);font-size:52px}
+.barra{display:flex;justify-content:space-between;align-items:center;padding:60px 80px 26px;color:var(--destaque);font-weight:600;font-size:.62em}
+.barra .voltar{font-size:1.05em}
+.data{text-align:center;color:var(--suave);font-size:.5em;margin-bottom:.4em}
+.encaixar{flex:1;min-height:0;overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:.7em;padding:30px 90px 60px}
+h1{font-family:var(--fonte-titulo);font-weight:800;font-size:1.65em;line-height:1.12;letter-spacing:-.015em}
+h1 mark,p mark,li mark{background:linear-gradient(180deg,transparent 55%,var(--barra) 55%);color:inherit}
+p{font-size:1em;line-height:1.45}
+p b{font-weight:800}
+.checks{list-style:none;display:flex;flex-direction:column;gap:.55em}
+.checks li{display:grid;grid-template-columns:1.2em 1fr;gap:.55em;font-size:1em;line-height:1.38}
+.checks li::before{content:"";width:1em;height:1em;border-radius:50%;border:3px solid var(--destaque);margin-top:.18em}
+.checks li.feito::before{background:var(--destaque);box-shadow:inset 0 0 0 5px var(--folha)}
+.checks li.feito span{color:var(--suave);text-decoration:line-through}
+.numeros{list-style:none;counter-reset:n;display:flex;flex-direction:column;gap:.6em}
+.numeros li{counter-increment:n;display:grid;grid-template-columns:1.4em 1fr;gap:.4em;line-height:1.38}
+.numeros li::before{content:counter(n)".";font-weight:800;color:var(--destaque)}
+.mao{font-family:var(--fonte-mao);font-size:1.45em;color:var(--destaque);line-height:1.1;transform:rotate(-2deg);align-self:flex-start}
+.folha-pautada{background-image:repeating-linear-gradient(180deg,transparent 0 62px,rgba(80,110,160,.18) 62px 64px);
+  background-position:0 26px}
+.margem::before{content:"";position:absolute;left:62px;top:0;bottom:0;width:3px;background:rgba(220,90,90,.35)}
+.rodape{display:flex;justify-content:space-between;padding:0 80px 60px;color:var(--suave);font-size:.5em}
+.capa .encaixar{justify-content:center}
+.capa h1{font-size:2.3em}
+img[data-vazia]{display:none}
+</style>
+</head>
+<body>
+
+<!-- SLIDE 1: CAPA (bloco de notas do celular) -->
+<section class="slide capa">
+  <div class="barra"><span class="voltar">‹ Notas</span><span>Concluído</span></div>
+  <div class="data">anotação de hoje</div>
+  <div class="encaixar">
+    <h1>Checklist pra parar de chegar à noite <mark>morrendo de fome</mark></h1>
+    <p class="mao">salva pra ver amanhã de manhã ↓</p>
+  </div>
+  <div class="rodape"><span>@arroba</span><span class="contador"></span></div>
+</section>
+
+<!-- CHECKLIST -->
+<section class="slide">
+  <div class="barra"><span class="voltar">‹ Notas</span><span>Concluído</span></div>
+  <div class="encaixar">
+    <h1>De manhã</h1>
+    <ul class="checks">
+      <li class="feito"><span>Café preto e mais nada</span></li>
+      <li><span>Café da manhã com proteína: ovo, iogurte ou queijo</span></li>
+      <li><span>Água por perto desde cedo</span></li>
+    </ul>
+  </div>
+  <div class="rodape"><span>@arroba</span><span class="contador"></span></div>
+</section>
+
+<!-- LISTA NUMERADA -->
+<section class="slide">
+  <div class="barra"><span class="voltar">‹ Notas</span><span>Concluído</span></div>
+  <div class="encaixar">
+    <h1>À tarde</h1>
+    <ol class="numeros">
+      <li><span>Um lanche planejado lá pelas 16h.</span></li>
+      <li><span>Se o almoço foi pequeno, o lanche é maior. Simples assim.</span></li>
+      <li><span>Fruta + uma fonte de proteína segura a fome por mais tempo.</span></li>
+    </ol>
+  </div>
+  <div class="rodape"><span>@arroba</span><span class="contador"></span></div>
+</section>
+
+<!-- FOLHA DE CADERNO PAUTADA (variação) -->
+<section class="slide folha-pautada margem">
+  <div class="barra" style="visibility:hidden"><span>.</span></div>
+  <div class="encaixar" style="justify-content:center">
+    <p class="mao" style="font-size:2.1em;color:var(--texto)">A fome da noite<br>começa de manhã.</p>
+    <p>Quando o dia tem comida de verdade, o jantar vira só o jantar.</p>
+  </div>
+  <div class="rodape"><span>@arroba</span><span class="contador"></span></div>
+</section>
+
+<!-- ÚLTIMO SLIDE: CHAMADA -->
+<section class="slide">
+  <div class="barra"><span class="voltar">‹ Notas</span><span>Concluído</span></div>
+  <div class="encaixar" style="justify-content:center">
+    <h1>Quer montar isso <mark>com a tua rotina</mark>?</h1>
+    <p>Me chama no direct com a palavra <b>NOITE</b> que eu te explico como funciona o meu acompanhamento.</p>
+  </div>
+  <div class="rodape"><span>@arroba</span><span class="contador"></span></div>
+</section>
+
+<script>
+(function(){
+  document.querySelectorAll('img').forEach(function(im){
+    function vazia(){ im.setAttribute('data-vazia',''); }
+    if(!im.getAttribute('src') || /^FOTO/.test(im.getAttribute('src'))) vazia();
+    im.addEventListener('error', vazia);
+  });
+  var slides=document.querySelectorAll('.slide'), n=parseInt(location.hash.slice(1),10);
+  if(n){ document.documentElement.classList.add('render'); slides.forEach(function(s,i){ if(i!==n-1) s.style.display='none'; }); }
+  slides.forEach(function(s,i){ var c=s.querySelector('.contador'); if(c) c.textContent=(i+1)+'/'+slides.length; });
+  function encaixar(){ slides.forEach(function(s){ var a=s.querySelector('.encaixar'); if(!a||s.style.display==='none') return;
+    var fs=parseFloat(getComputedStyle(s).fontSize); while(a.scrollHeight>a.clientHeight+2 && fs>22){ fs-=1; s.style.fontSize=fs+'px'; } }); }
+  (document.fonts?document.fonts.ready:Promise.resolve()).then(encaixar); window.addEventListener('load',encaixar);
+})();
+</script>
+</body>
+</html>

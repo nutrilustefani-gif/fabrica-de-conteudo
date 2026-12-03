@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Modelo: impacto</title>
+<!-- MODELO "IMPACTO": letras enormes em fundo de cor chapada, uma ideia por slide, números grandes.
+     Bom para mito x verdade, opinião forte, lista curta, "3 erros", conteúdo de alcance.
+     Troque as variáveis do :root pelas da marca. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cor-1:#1F3B2D;          /* fundo principal */
+  --cor-2:#F2EBDD;          /* fundo alternado (claro) */
+  --cor-3:#E8B04B;          /* destaque: marca-texto, números */
+  --texto-1:#F2EBDD;        /* texto sobre a cor 1 */
+  --texto-2:#1F3B2D;        /* texto sobre a cor 2 */
+  --fonte-titulo:'Archivo Black',sans-serif;
+  --fonte-texto:'Archivo',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html:not(.render) body{background:#cfcac4;padding:30px;display:flex;flex-wrap:wrap;gap:30px}
+html:not(.render) .slide{zoom:.42}
+html.render,html.render body{width:1080px;height:1350px;overflow:hidden}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;display:flex;flex-direction:column;
+  background:var(--cor-1);color:var(--texto-1);font-family:var(--fonte-texto);font-size:42px;padding:80px 90px 70px}
+.slide.claro{background:var(--cor-2);color:var(--texto-2)}
+.slide.destaque{background:var(--cor-3);color:var(--texto-2)}
+.topo{display:flex;justify-content:space-between;font-weight:700;font-size:.6em;letter-spacing:.06em;opacity:.8}
+.encaixar{flex:1;min-height:0;overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:.6em}
+h1,h2{font-family:var(--fonte-titulo);font-weight:400;text-transform:uppercase;letter-spacing:-.01em;line-height:1.12}
+h1{font-size:2.8em}
+h2{font-size:1.9em}
+h1 mark,h2 mark{background:var(--cor-3);color:var(--texto-2);padding:.02em .12em 0;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.slide.destaque h1 mark,.slide.destaque h2 mark{background:var(--texto-2);color:var(--cor-3)}
+p{font-size:1em;line-height:1.4;font-weight:500;max-width:22em}
+p b{font-weight:700}
+.numero{font-family:var(--fonte-titulo);font-size:7em;line-height:.8;color:var(--cor-3)}
+.slide.destaque .numero{color:var(--texto-2)}
+.etiqueta{align-self:flex-start;font-family:var(--fonte-titulo);text-transform:uppercase;font-size:.7em;letter-spacing:.04em;
+  padding:.35em .7em;border:3px solid currentColor;border-radius:999px}
+.etiqueta.mito{background:transparent}
+.etiqueta.verdade{background:var(--cor-3);border-color:var(--cor-3);color:var(--texto-2)}
+.rodape{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:.6em;opacity:.8}
+.seta{font-family:var(--fonte-titulo);font-size:1.6em;opacity:1}
+img[data-vazia]{display:none}
+.foto-circulo{width:6em;height:6em;border-radius:50%;overflow:hidden;border:6px solid var(--cor-3);background:var(--cor-2);align-self:flex-start}
+.foto-circulo img{width:100%;height:100%;object-fit:cover}
+</style>
+</head>
+<body>
+
+<!-- SLIDE 1: CAPA -->
+<section class="slide">
+  <div class="topo"><span>@arroba</span><span class="contador"></span></div>
+  <div class="encaixar">
+    <h1>3 erros que <mark>aumentam</mark> a tua fome da noite</h1>
+    <p>O terceiro quase todo mundo comete achando que está acertando.</p>
+  </div>
+  <div class="rodape"><span>arrasta</span><span class="seta">→</span></div>
+</section>
+
+<!-- NÚMERO GRANDE (um item por slide) -->
+<section class="slide claro">
+  <div class="topo"><span>@arroba</span><span class="contador"></span></div>
+  <div class="encaixar">
+    <span class="numero">1</span>
+    <h2>Pular o café da manhã</h2>
+    <p>Parece que você está economizando. Mas a conta chega à noite, com juros.</p>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="topo"><span>@arroba</span><span class="contador"></span></div>
+  <div class="encaixar">
+    <span class="numero">2</span>
+    <h2>Almoço pequeno e <mark>sem proteína</mark></h2>
+    <p>Às 16h a fome volta inteira, e o lanche vira o que estiver na gaveta.</p>
+  </div>
+</section>
+
+<!-- MITO E VERDADE -->
+<section class="slide claro">
+  <div class="topo"><span>@arroba</span><span class="contador"></span></div>
+  <div class="encaixar">
+    <span class="etiqueta mito">Mito</span>
+    <h2>Comer à noite engorda</h2>
+    <span class="etiqueta verdade">Verdade</span>
+    <p>O que pesa é chegar no jantar com tanta fome que você come em pé, rápido e sem perceber.</p>
+  </div>
+</section>
+
+<!-- SLIDE DE DESTAQUE (frase central) -->
+<section class="slide destaque">
+  <div class="topo"><span>@arroba</span><span class="contador"></span></div>
+  <div class="encaixar">
+    <h1>A fome da noite <mark>começa de manhã</mark></h1>
+  </div>
+</section>
+
+<!-- ÚLTIMO SLIDE: CHAMADA com foto redonda -->
+<section class="slide">
+  <div class="topo"><span>@arroba</span><span class="contador"></span></div>
+  <div class="encaixar">
+    <div class="foto-circulo"><img src="FOTO.jpg" alt=""></div>
+    <h2>Quer ajuda pra montar o teu dia?</h2>
+    <p>Me manda <b>NOITE</b> no direct que eu te explico como funciona o meu acompanhamento.</p>
+  </div>
+</section>
+
+<script>
+(function(){
+  document.querySelectorAll('img').forEach(function(im){
+    function vazia(){ im.setAttribute('data-vazia',''); }
+    if(!im.getAttribute('src') || /^FOTO/.test(im.getAttribute('src'))) vazia();
+    im.addEventListener('error', vazia);
+  });
+  var slides=document.querySelectorAll('.slide'), n=parseInt(location.hash.slice(1),10);
+  if(n){ document.documentElement.classList.add('render'); slides.forEach(function(s,i){ if(i!==n-1) s.style.display='none'; }); }
+  slides.forEach(function(s,i){ var c=s.querySelector('.contador'); if(c) c.textContent=String(i+1).padStart(2,'0')+'/'+String(slides.length).padStart(2,'0'); });
+  function encaixar(){ slides.forEach(function(s){ var a=s.querySelector('.encaixar'); if(!a||s.style.display==='none') return;
+    var fs=parseFloat(getComputedStyle(s).fontSize); while(a.scrollHeight>a.clientHeight+2 && fs>22){ fs-=1; s.style.fontSize=fs+'px'; } }); }
+  (document.fonts?document.fonts.ready:Promise.resolve()).then(encaixar); window.addEventListener('load',encaixar);
+})();
+</script>
+</body>
+</html>

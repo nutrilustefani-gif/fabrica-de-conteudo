@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Modelo: revista</title>
+<!-- MODELO "REVISTA": capa com foto inteira e título serifado grande, miolo como página de revista.
+     Bom para conteúdo educativo mais elegante, explicação, mito x fato, história com fotos.
+     Troque as variáveis do :root pelas da marca. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --fundo:#F5F0E8;          /* papel da revista */
+  --texto:#221E1B;
+  --suave:#7A7068;
+  --destaque:#9C4A2F;       /* itálico colorido, números, fios */
+  --escuro:#221E1B;         /* fundo do slide de frase */
+  --fonte-titulo:'DM Serif Display',serif;
+  --fonte-texto:'Inter',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html:not(.render) body{background:#cfcac4;padding:30px;display:flex;flex-wrap:wrap;gap:30px}
+html:not(.render) .slide{zoom:.42}
+html.render,html.render body{width:1080px;height:1350px;overflow:hidden}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;display:flex;flex-direction:column;
+  background:var(--fundo);color:var(--texto);font-family:var(--fonte-texto);font-size:40px;padding:90px 96px 80px}
+.topo{display:flex;justify-content:space-between;font-size:.55em;letter-spacing:.18em;text-transform:uppercase;
+  font-weight:600;color:var(--suave);border-bottom:2px solid currentColor;padding-bottom:.9em;margin-bottom:1.4em}
+.encaixar{flex:1;min-height:0;overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:.7em}
+h1,h2{font-family:var(--fonte-titulo);font-weight:400;line-height:1.02;letter-spacing:-.01em}
+h1{font-size:2.9em}
+h2{font-size:2.05em}
+h1 em,h2 em{color:var(--destaque)}
+.chapeu{font-size:.62em;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--destaque)}
+p{font-size:.95em;line-height:1.5}
+p b{font-weight:700}
+.fio{width:3em;height:4px;background:var(--destaque)}
+/* capa com foto inteira */
+.slide.capa{padding:0;color:#fff}
+.slide.capa .foto{position:absolute;inset:0;background:linear-gradient(160deg,#b9a99a,#6d5d50)}
+.slide.capa .foto img{width:100%;height:100%;object-fit:cover}
+.slide.capa .veu{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,0) 45%,rgba(0,0,0,.78) 100%)}
+.slide.capa .dentro{position:relative;flex:1;display:flex;flex-direction:column;padding:80px 90px 90px;min-height:0}
+.slide.capa .topo{color:#fff}
+.slide.capa .encaixar{justify-content:flex-end}
+.slide.capa h1 em{color:#fff;font-style:italic}
+.slide.capa p{font-size:1em;max-width:22em;opacity:.95}
+/* página com foto em cima */
+.foto-topo{height:44%;margin:-90px -96px 1.2em;background:linear-gradient(160deg,#c9bcae,#8f7f71);flex-shrink:0}
+.foto-topo img{width:100%;height:100%;object-fit:cover;display:block}
+/* lista numerada estilo índice */
+.itens{display:flex;flex-direction:column;gap:.9em}
+.item{display:grid;grid-template-columns:2.2em 1fr;gap:.6em;align-items:start;border-top:1.5px solid rgba(0,0,0,.15);padding-top:.7em}
+.item .num{font-family:var(--fonte-titulo);font-size:2em;line-height:.9;color:var(--destaque)}
+.item b{display:block;font-size:1em;margin-bottom:.15em}
+.item span{font-size:.85em;line-height:1.45;color:var(--suave)}
+/* frase */
+.slide.frase{background:var(--escuro);color:#fff}
+.slide.frase .topo{color:rgba(255,255,255,.6)}
+.slide.frase h2{font-size:2.5em;font-style:italic}
+.slide.frase .aspas{font-family:var(--fonte-titulo);font-size:6em;line-height:.6;color:var(--destaque);height:.45em}
+/* chamada */
+.botao{align-self:flex-start;border:2px solid var(--texto);border-radius:999px;padding:.5em 1.1em;font-weight:700;font-size:.85em;margin-top:.4em}
+.rodape{display:flex;justify-content:space-between;font-size:.55em;letter-spacing:.15em;text-transform:uppercase;color:var(--suave);padding-top:1em}
+.slide.capa .rodape,.slide.frase .rodape{color:rgba(255,255,255,.75)}
+img[data-vazia]{display:none}
+</style>
+</head>
+<body>
+
+<!-- SLIDE 1: CAPA com foto inteira (troque FOTO.jpg pelo caminho da foto) -->
+<section class="slide capa">
+  <div class="foto"><img src="FOTO.jpg" alt=""></div>
+  <div class="veu"></div>
+  <div class="dentro">
+    <div class="topo"><span>@arroba</span><span>edição nº 12</span></div>
+    <div class="encaixar">
+      <span class="chapeu" style="color:#fff">Comportamento alimentar</span>
+      <h1>A fome da noite <em>começa de manhã</em></h1>
+      <p>O que acontece no teu dia antes de você abrir a geladeira às 21h.</p>
+    </div>
+    <div class="rodape"><span class="contador"></span><span>arrasta →</span></div>
+  </div>
+</section>
+
+<!-- PÁGINA DE TEXTO -->
+<section class="slide">
+  <div class="topo"><span>@arroba</span><span class="contador"></span></div>
+  <div class="encaixar">
+    <span class="chapeu">O que eu vejo nos atendimentos</span>
+    <h2>Ela acha que é falta de <em>disciplina</em>.</h2>
+    <div class="fio"></div>
+    <p>Passa o dia tentando comer o mínimo possível. Café preto, uma fruta, um almoço pequeno. Às 21h, abre a geladeira em pé e come tudo o que evitou o dia inteiro.</p>
+    <p>No dia seguinte, promete começar de novo.</p>
+  </div>
+</section>
+
+<!-- PÁGINA COM FOTO EM CIMA -->
+<section class="slide">
+  <div class="foto-topo"><img src="FOTO.jpg" alt=""></div>
+  <div class="encaixar" style="justify-content:flex-start">
+    <span class="chapeu">A virada</span>
+    <h2>Quando o dia tem comida de verdade, <em>a noite acalma</em>.</h2>
+    <p>Comida de verdade durante o dia faz você chegar no jantar com uma fome que dá pra conversar.</p>
+  </div>
+  <div class="rodape"><span>@arroba</span><span class="contador"></span></div>
+</section>
+
+<!-- LISTA EM FORMA DE ÍNDICE -->
+<section class="slide">
+  <div class="topo"><span>@arroba</span><span class="contador"></span></div>
+  <div class="encaixar">
+    <h2>Três ajustes que eu faço <em>primeiro</em></h2>
+    <div class="itens">
+      <div class="item"><span class="num">1</span><div><b>Café da manhã com proteína</b><span>Ovo, iogurte, queijo. O que cabe na tua rotina.</span></div></div>
+      <div class="item"><span class="num">2</span><div><b>Um lanche planejado à tarde</b><span>Aquele das 16h, que segura a fome até o jantar.</span></div></div>
+      <div class="item"><span class="num">3</span><div><b>Jantar de verdade</b><span>Prato montado, sentada, sem culpa.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FRASE EM FUNDO ESCURO -->
+<section class="slide frase">
+  <div class="topo"><span>@arroba</span><span class="contador"></span></div>
+  <div class="encaixar">
+    <div class="aspas">“</div>
+    <h2>Antes de concluir que te falta força de vontade, olha pro teu dia.</h2>
+  </div>
+</section>
+
+<!-- ÚLTIMO SLIDE: CHAMADA -->
+<section class="slide">
+  <div class="topo"><span>@arroba</span><span class="contador"></span></div>
+  <div class="encaixar">
+    <span class="chapeu">Pra você que se reconheceu</span>
+    <h2>Quer entender o que está acontecendo <em>na tua rotina</em>?</h2>
+    <p>Me chama no direct com a palavra <b>NOITE</b> que eu te explico como funciona o meu acompanhamento.</p>
+    <span class="botao">Direct → NOITE</span>
+  </div>
+</section>
+
+<script>
+(function(){
+  document.querySelectorAll('img').forEach(function(im){
+    function vazia(){ im.setAttribute('data-vazia',''); }
+    if(!im.getAttribute('src') || /^FOTO/.test(im.getAttribute('src'))) vazia();
+    im.addEventListener('error', vazia);
+  });
+  var slides=document.querySelectorAll('.slide'), n=parseInt(location.hash.slice(1),10);
+  if(n){ document.documentElement.classList.add('render'); slides.forEach(function(s,i){ if(i!==n-1) s.style.display='none'; }); }
+  slides.forEach(function(s,i){ s.querySelectorAll('.contador').forEach(function(c){ c.textContent=String(i+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0'); }); });
+  function encaixar(){ slides.forEach(function(s){ var a=s.querySelector('.encaixar'); if(!a||s.style.display==='none') return;
+    var fs=parseFloat(getComputedStyle(s).fontSize); while(a.scrollHeight>a.clientHeight+2 && fs>22){ fs-=1; s.style.fontSize=fs+'px'; } }); }
+  (document.fonts?document.fonts.ready:Promise.resolve()).then(encaixar); window.addEventListener('load',encaixar);
+})();
+</script>
+</body>
+</html>

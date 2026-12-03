@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Modelo: post de texto</title>
+<!-- MODELO "POST DE TEXTO": parece um post de rede social com foto de perfil, nome e @.
+     Bom para opinião, reflexão, frase forte, bastidor. Troque as variáveis do :root pelas da marca. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --fundo:#FFFFFF;          /* cor de fundo dos slides */
+  --fundo-alt:#F3EFEA;      /* fundo alternativo (slides pares, se quiser variar) */
+  --texto:#1A1A1A;          /* cor do texto */
+  --suave:#6B6B6B;          /* @, contador, detalhes */
+  --destaque:#C8553D;       /* cor de destaque (palavra marcada, setinha) */
+  --fonte-titulo:'Inter',sans-serif;
+  --fonte-texto:'Inter',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html:not(.render) body{background:#cfcac4;padding:30px;display:flex;flex-wrap:wrap;gap:30px}
+html:not(.render) .slide{zoom:.42}
+html.render,html.render body{width:1080px;height:1350px;overflow:hidden}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;display:flex;flex-direction:column;
+  background:var(--fundo);color:var(--texto);font-family:var(--fonte-texto);font-size:52px;padding:110px 100px 70px}
+.slide.alt{background:var(--fundo-alt)}
+.encaixar{flex:1;min-height:0;overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:.8em}
+.perfil{display:flex;align-items:center;gap:.55em;margin-bottom:.2em}
+.avatar{width:2.6em;height:2.6em;border-radius:50%;overflow:hidden;background:var(--destaque);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1em;flex-shrink:0}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.nome{display:block;font-weight:800;font-size:.95em;line-height:1.2}
+.arroba{display:block;color:var(--suave);font-size:.8em}
+.texto{font-size:1.05em;line-height:1.38;font-weight:500;white-space:pre-line}
+.texto.grande{font-size:1.45em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+.texto b,.texto strong{font-weight:800}
+.texto mark{background:none;color:var(--destaque);font-weight:800}
+ol.lista,ul.lista{list-style:none;display:flex;flex-direction:column;gap:.55em;font-size:1em;line-height:1.35}
+ol.lista{counter-reset:n}
+ol.lista li{counter-increment:n;padding-left:1.6em;position:relative}
+ol.lista li::before{content:counter(n)".";position:absolute;left:0;font-weight:800;color:var(--destaque)}
+ul.lista li{padding-left:1.4em;position:relative}
+ul.lista li::before{content:"✓";position:absolute;left:0;font-weight:800;color:var(--destaque)}
+.imagem{border-radius:28px;overflow:hidden;border:2px solid rgba(0,0,0,.08);max-height:11em;flex-shrink:1;min-height:0;
+  background:repeating-linear-gradient(45deg,#e6e1dc 0 20px,#efebe6 20px 40px)}
+.imagem img{width:100%;height:100%;object-fit:cover;display:block}
+.rodape{display:flex;justify-content:space-between;align-items:center;font-size:.7em;color:var(--suave);padding-top:.8em}
+.arrasta{color:var(--destaque);font-weight:700}
+.chamada{display:inline-block;background:var(--texto);color:var(--fundo);font-weight:800;border-radius:999px;
+  padding:.45em 1em;font-size:.95em;align-self:flex-start}
+img[data-vazia]{display:none}
+</style>
+</head>
+<body>
+
+<!-- SLIDE 1: CAPA. Texto grande, pode ter imagem embaixo. -->
+<section class="slide">
+  <div class="encaixar">
+    <div class="perfil">
+      <div class="avatar"><img src="FOTO_DE_PERFIL.jpg" alt="">NS</div>
+      <div><span class="nome">Nome da Profissional</span><span class="arroba">@arroba</span></div>
+    </div>
+    <p class="texto grande">Você come certinho o dia todo e à noite parece que <mark>perdeu o controle</mark>?</p>
+    <p class="texto">Isso tem explicação, e ela começa bem antes do jantar.</p>
+  </div>
+  <div class="rodape"><span class="contador"></span><span class="arrasta">arrasta →</span></div>
+</section>
+
+<!-- SLIDE DE TEXTO -->
+<section class="slide alt">
+  <div class="encaixar">
+    <div class="perfil">
+      <div class="avatar"><img src="FOTO_DE_PERFIL.jpg" alt="">NS</div>
+      <div><span class="nome">Nome da Profissional</span><span class="arroba">@arroba</span></div>
+    </div>
+    <p class="texto">Tem uma situação que eu vejo se repetir em muitos atendimentos.
+
+A pessoa passa o dia tentando comer o mínimo possível. Café preto, uma fruta, um almoço pequeno.
+
+Às 21h, abre a geladeira em pé.</p>
+  </div>
+  <div class="rodape"><span class="contador"></span></div>
+</section>
+
+<!-- SLIDE DE LISTA (ol = números, ul = check) -->
+<section class="slide">
+  <div class="encaixar">
+    <div class="perfil">
+      <div class="avatar"><img src="FOTO_DE_PERFIL.jpg" alt="">NS</div>
+      <div><span class="nome">Nome da Profissional</span><span class="arroba">@arroba</span></div>
+    </div>
+    <p class="texto grande">3 coisas que aumentam a fome da noite:</p>
+    <ol class="lista">
+      <li>Pular o café da manhã achando que está economizando.</li>
+      <li>Almoçar pouco e sem proteína.</li>
+      <li>Passar a tarde inteira sem comer nada.</li>
+    </ol>
+  </div>
+  <div class="rodape"><span class="contador"></span></div>
+</section>
+
+<!-- SLIDE COM IMAGEM -->
+<section class="slide alt">
+  <div class="encaixar">
+    <div class="perfil">
+      <div class="avatar"><img src="FOTO_DE_PERFIL.jpg" alt="">NS</div>
+      <div><span class="nome">Nome da Profissional</span><span class="arroba">@arroba</span></div>
+    </div>
+    <p class="texto">Quando a gente organiza o dia, a noite deixa de ser uma briga.</p>
+    <figure class="imagem"><img src="FOTO.jpg" alt=""></figure>
+  </div>
+  <div class="rodape"><span class="contador"></span></div>
+</section>
+
+<!-- ÚLTIMO SLIDE: CHAMADA -->
+<section class="slide">
+  <div class="encaixar">
+    <div class="perfil">
+      <div class="avatar"><img src="FOTO_DE_PERFIL.jpg" alt="">NS</div>
+      <div><span class="nome">Nome da Profissional</span><span class="arroba">@arroba</span></div>
+    </div>
+    <p class="texto grande">Antes de concluir que te falta disciplina, vale entender o que está acontecendo na tua rotina.</p>
+    <p class="texto">Se você se reconheceu, me chama no direct que eu te explico como funciona o meu acompanhamento.</p>
+    <span class="chamada">Me chama no direct</span>
+  </div>
+  <div class="rodape"><span class="contador"></span></div>
+</section>
+
+<script>
+/* Não precisa mexer daqui pra baixo.
+   arquivo.html      -> mostra todos os slides (prévia)
+   arquivo.html#3    -> mostra só o slide 3 em 1080x1350 (é assim que o Chrome tira a foto) */
+(function(){
+  document.querySelectorAll('img').forEach(function(im){
+    function vazia(){ im.setAttribute('data-vazia',''); }
+    if(!im.getAttribute('src') || /^(FOTO|FOTO_DE_PERFIL)/.test(im.getAttribute('src'))) vazia();
+    im.addEventListener('error', vazia);
+    im.addEventListener('load', function(){ var a=im.closest('.avatar'); if(a) a.childNodes.forEach(function(n){ if(n.nodeType===3) n.textContent=''; }); });
+  });
+  var slides = document.querySelectorAll('.slide'), n = parseInt(location.hash.slice(1),10);
+  if(n){ document.documentElement.classList.add('render');
+    slides.forEach(function(s,i){ if(i!==n-1) s.style.display='none'; }); }
+  slides.forEach(function(s,i){ var c=s.querySelector('.contador'); if(c) c.textContent=(i+1)+'/'+slides.length; });
+  function encaixar(){
+    slides.forEach(function(s){
+      var area = s.querySelector('.encaixar'); if(!area || s.style.display==='none') return;
+      var fs = parseFloat(getComputedStyle(s).fontSize);
+      while((area.scrollHeight > area.clientHeight + 2) && fs > 24){ fs -= 1; s.style.fontSize = fs+'px'; }
+    });
+  }
+  (document.fonts ? document.fonts.ready : Promise.resolve()).then(encaixar);
+  window.addEventListener('load', encaixar);
+})();
+</script>
+</body>
+</html>
