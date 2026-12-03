@@ -72,7 +72,7 @@ Quanto mais seu, mais o Claude escreve e desenha como você.
 - onde achar: nos seus **Salvos** do Instagram, em perfis que você admira (de qualquer área), ou
   no Pinterest pesquisando "carrossel instagram" + o seu tema;
 - **não tem nenhuma?** Tudo bem: na configuração o Claude **cria as referências pra você**. Ele
-  monta o mesmo carrossel nos 5 modelos com as suas cores, você escolhe as que têm a sua cara, e
+  monta o mesmo carrossel nos 4 modelos com as suas cores, você escolhe as que têm a sua cara, e
   elas viram as suas referências.
 
 **marca/fotos** (opcional): fotos suas, em pé e com espaço em volta funcionam melhor de fundo.
@@ -144,7 +144,7 @@ O que você nunca diria aqui?"**. Cada correção sua vira uma regra no arquivo
 
 - Com referências: ele descreve o que elas têm em comum, propõe cores e fontes (gratuitas) e mostra
   o mesmo texto em 2 ou 3 modelos.
-- Sem referências: ele cria as referências pra você nos 5 modelos e você escolhe.
+- Sem referências: ele cria as referências pra você nos 4 modelos e você escolhe.
 - Se você ama um estilo diferente de todos, ele cria um **modelo próprio** seu.
 
 ## Passo 7 · Automações

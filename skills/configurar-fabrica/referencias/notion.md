@@ -45,7 +45,7 @@ CREATE TABLE (
   "Ideia" TITLE,
   "Etapa" SELECT('💡 Ideia':yellow, '✏️ Para editar':orange, '🎨 Arte pronta':purple, '📅 Programado':blue, '✅ Postado':green, '🗑️ Descartada':gray),
   "Formato" SELECT('Carrossel':pink, 'Reels':red, 'Stories':orange, 'Post estático':brown),
-  "Modelo" SELECT('Claude escolhe':default, 'Post de texto':gray, 'Revista':brown, 'Colagem':orange, 'Caderno':yellow, 'Impacto':green),
+  "Modelo" SELECT('Claude escolhe':default, 'Post de texto':gray, 'Revista':brown, 'Caderno':yellow, 'Impacto':green),
   "Pilar" SELECT(<um por pilar dela>),
   "Origem" SELECT('Sessão gravada':blue, 'Ideia minha':pink, 'Referência':purple),
   "Fonte" RICH_TEXT,

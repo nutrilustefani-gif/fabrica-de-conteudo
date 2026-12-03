@@ -20,10 +20,10 @@ Olhe `marca/referencias/` e o que ela anexou na conversa.
   > 10 carrosséis que te fazem parar de rolar. Pode ser de qualquer área. No Pinterest, pesquise
   > "carrossel instagram" + o seu tema. Depois arraste os prints aqui na conversa.
   > **B) Eu crio as referências pra você:** com as cores que você me disser (ou que eu sugerir a
-  > partir das suas fotos e do seu jeito), eu monto o mesmo carrossel nos 5 modelos e você escolhe
+  > partir das suas fotos e do seu jeito), eu monto o mesmo carrossel nos 4 modelos e você escolhe
   > os que mais têm a sua cara. Eles viram as suas referências.
 
-  Se ela escolher **B**, pule para o item 2 e, no item 3, gere a prévia nos **5 modelos** (não só 2
+  Se ela escolher **B**, pule para o item 2 e, no item 3, gere a prévia nos **4 modelos** (não só 2
   ou 3). Salve as imagens que ela escolher em `marca/referencias/criadas-pelo-claude/` e anote em
   `visual.md` que essas são as referências dela.
 
@@ -31,7 +31,7 @@ Olhe `marca/referencias/` e o que ela anexou na conversa.
 
 Abra cada imagem de `marca/referencias/` (e as que ela anexou) com a ferramenta de leitura de
 imagem. Para cada uma, descreva em 2 linhas: cores, tipo de letra (serifada, bastão, manuscrita,
-condensada), organização (foto de fundo, só texto, colagem, lista...), elementos (fita, selo,
+condensada), organização (foto de fundo, só texto, lista...), elementos (fita, selo,
 moldura, setas) e a qual modelo do kit ela mais se parece.
 
 Depois diga, em linguagem simples, o que as referências têm em comum ("você gosta de fundo claro,

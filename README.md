@@ -5,7 +5,7 @@ conteúdo no Notion, e as ideias escolhidas em carrossel pronto, com a sua voz e
 
 Funciona no **app do Claude** (aba **Code**), no Mac e no Windows. Não precisa de terminal.
 
-![Os 5 modelos de carrossel](docs/modelos.jpg)
+![Os 4 modelos de carrossel](docs/modelos.jpg)
 
 ## Como funciona
 
